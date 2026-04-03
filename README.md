@@ -44,8 +44,7 @@ git push -u origin main
 
 ## 🔐 Admin Access
 
-- **Username:** `Dev1`
-- **Password:** `johnmccena`
+- **Username:**`
 - The admin account is auto-created on first visit
 - Admin can: resolve predictions, edit credits, ban users, view audit logs
 
